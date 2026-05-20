@@ -1,0 +1,56 @@
+{
+    "1505428428042535032": {
+        "hp": 1,
+        "max_hp": 110,
+        "money": 2267,
+        "level": 3,
+        "exp": 135,
+        "area": "\u6d45\u702c",
+        "boat": "\u30dc\u30ed\u821f",
+        "rod": "\u6728\u306e\u68d2\u306e\u91e3\u308a\u7aff",
+        "bed": "\u30dc\u30ed\u5e03\u56e3",
+        "kitchen": "\u306a\u3057",
+        "dex": [
+            "\u6f6e\u6d41\u30de\u30b0\u30ed",
+            "\u7802\u8df3\u3073\u30cf\u30bc",
+            "\u9280\u5c3e\u30cb\u30b7\u30f3",
+            "\u5c0f\u6ce2\u30b5\u30d0",
+            "\u6f6e\u706f\u30bf\u30a4",
+            "\u84bc\u9c57\u30aa\u30aa\u30ab\u30b8\u30ad",
+            "\u9752\u7e1e\u30ab\u30de\u30b9",
+            "\u767d\u8179\u30b3\u30ce\u30b7\u30ed",
+            "\u6f6e\u98a8\u30a2\u30b8",
+            "\u6ce1\u30d2\u30ec\u30a4\u30ef\u30b7",
+            "\u6ce2\u8ffd\u3044\u30b5\u30e8\u30ea",
+            "\u73ca\u745a\u30c4\u30e0\u30ae",
+            "\u5915\u51ea\u30d6\u30ea"
+        ],
+        "inventory": [],
+        "artifacts": [],
+        "artifact_equipped": [],
+        "gacha_stone": 1,
+        "lucky": true,
+        "last_recovery": 1779242544.607282
+    },
+    "1457538131090870534": {
+        "hp": 60,
+        "max_hp": 100,
+        "money": 80,
+        "level": 1,
+        "exp": 20,
+        "area": "\u6d45\u702c",
+        "boat": "\u30dc\u30ed\u821f",
+        "rod": "\u6728\u306e\u68d2\u306e\u91e3\u308a\u7aff",
+        "bed": "\u30dc\u30ed\u5e03\u56e3",
+        "kitchen": "\u306a\u3057",
+        "dex": [
+            "\u6ce1\u30d2\u30ec\u30a4\u30ef\u30b7",
+            "\u6f6e\u98a8\u30a2\u30b8",
+            "\u7802\u8df3\u3073\u30cf\u30bc"
+        ],
+        "inventory": [],
+        "artifacts": [],
+        "artifact_equipped": [],
+        "gacha_stone": 0
+    }
+}
